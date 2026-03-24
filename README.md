@@ -11,8 +11,9 @@ This repository contains the configuration and schematics for a custom Garage Do
 ## Repository Structure
 - `garage-door-esp32c3.yaml`: The main ESPHome configuration file.
 - `components/`: Local copy of the `secplus_gdo` component for stability.
-- `schematics/`: Fritzing schematic files.
-- `images/`: Screenshots of the hardware/software setup.
+- `GDO_GELIDUS_ESP32-c3_20260326.fzz`: Fritzing schematic file.
+- `Screenshot_20260324_141035.png`: Hardware/software setup image.
+- `Screenshot_20260324_141130.png`: UI Preview image.
 
 ## Usage
 1. Clone this repository.
@@ -21,10 +22,10 @@ This repository contains the configuration and schematics for a custom Garage Do
 4. Run `esphome run garage-door-esp32c3.yaml`.
 
 ## Schematics
-The Fritzing schematic can be found in the `schematics/` folder.
+The Fritzing schematic is in the root folder.
 
-![Wiring Diagram](images/Screenshot_20260324_141035.png)
-![UI Preview](images/Screenshot_20260324_141130.png)
+![Wiring Diagram](Screenshot_20260324_141035.png)
+![UI Preview](Screenshot_20260324_141130.png)
 
 ## License
 [Insert License Here - usually MIT or GPL if based on Gelidus research]
