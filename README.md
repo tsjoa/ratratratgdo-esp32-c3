@@ -13,6 +13,8 @@ This is the configuration running on the device `Garage2` in Home Assistant
 - Light, remote lock, motion, obstruction, motor and wall button entities
 - Opening/closing duration, client ID and protocol settings
 - Learn, toggle-only and obstruction override switches
+- Automatic re-sync: after a firmware update, if the opener has not synced
+  within 45 s, the device presses Re-sync itself (once per build)
 - Extra sensors on the same board: BMP280 and AHT20 on I2C (GPIO0/GPIO1),
   three PIR motion sensors on GPIO2-4
 
