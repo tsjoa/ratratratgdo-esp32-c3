@@ -31,7 +31,8 @@ This is the configuration running on the device `Garage2` in Home Assistant
 ## Repository structure
 - `gelidus-c3-20260314.yaml`: the ESPHome configuration.
 - `gdo_components/`: local copy of the `secplus_gdo` external component
-  (esphome-secplus-gdo at commit `52c0a36`, GDOLIB pinned to v1.2.8), kept
+  (esphome-secplus-gdo at commit `52c0a36`, GDOLIB pinned to the v1.2.8
+  merge commit `7ca244f`, by full hash), kept
   local so builds stay reproducible.
 - `GDO_GELIDUS_ESP32-c3_20260326.fzz`: Fritzing schematic.
 - `Screenshot_*.png`: wiring and UI previews.

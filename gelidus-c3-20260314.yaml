@@ -52,7 +52,7 @@ esphome:
     then:
       - delay: 45s
       - lambda: |-
-          const uint32_t build = App.get_config_hash() ^ fnv1a_hash(App.get_compilation_time());
+          const uint32_t build = App.get_config_hash() ^ (uint32_t) App.get_build_time();
           if (id(last_build_id) == build) return;
           id(last_build_id) = build;
           global_preferences->sync();

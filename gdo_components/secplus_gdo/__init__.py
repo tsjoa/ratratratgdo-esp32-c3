@@ -89,6 +89,6 @@ async def to_code(config):
     cg.add_library(
         name="GDOLIB",
         # pinned to v1.2.8 (7ca244f), the version the running firmware was built with in April 2026
-        repository="https://github.com/gelidusresearch/gdolib.git#7ca244f",
+        repository="https://github.com/gelidusresearch/gdolib.git#7ca244f15c03f0685b3744fa052aa052df7fd00f",
         version="1.2.8",
     )
