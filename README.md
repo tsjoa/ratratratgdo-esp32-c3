@@ -6,7 +6,7 @@ built on an ESP32-C3-DevKitM-1. It talks Security+ to the opener through the
 light, lock and sensors.
 
 This is the configuration running on the device `Garage2` in Home Assistant
-(ESPHome 2026.3.2, flashed 2026-12-01).
+(ESPHome 2026.3.2, flashed 2026-12-12).
 
 ## Features
 - Garage door cover with position control and a calibration button
