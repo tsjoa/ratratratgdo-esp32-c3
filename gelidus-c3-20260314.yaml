@@ -82,6 +82,9 @@ wifi:
 captive_portal:
 
 web_server:
+  auth:
+    username: !secret garage2_web_username
+    password: !secret garage2_web_password
 
 status_led:
   pin: ${led_builtin}
